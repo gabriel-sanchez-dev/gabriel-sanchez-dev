@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hola, soy Gabriel 👋
 
-<!--
-**gabriel-sanchez-dev/gabriel-sanchez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web en formación, estudiante de Software en el ITLA (Santo Domingo, RD). Me interesan el desarrollo front-end y construir aplicaciones que resuelvan problemas reales.
 
-Here are some ideas to get you started:
+**Tecnologías**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Front-end:** React, TypeScript, CSS, HTML, JavaScript
+- **Back-end y bases de datos:** Python, Flask, SQL, PostgreSQL, Supabase
+- **Herramientas:** Git, GitHub, Claude Code, AppSheet
+
+**Experiencia**
+
+Desarrollo de aplicaciones web con React, TypeScript y Supabase, y aplicaciones low-code con AppSheet durante mi pasantía en Laboratorios LAM.
+
+**Contacto**
+
+- LinkedIn: https://www.linkedin.com/in/gabriel-s%C3%A1nchez-reynoso-3bb5a5241/
